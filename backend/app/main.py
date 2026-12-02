@@ -17,10 +17,10 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
-        "http://127.0.0.1:5173",
+        
         "http://localhost:3000",
-        "http://127.0.0.1:3000",
-        "https://6fcgv2p5-5173.inc1.devtunnels.ms"
+    
+        "https://policy-pilot-yclm.vercel.app"
     ],
     allow_origin_regex=r"^https?://(localhost|127\.0\.0\.1)(:\d+)?$",
     allow_credentials=True,
