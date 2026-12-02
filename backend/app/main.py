@@ -16,9 +16,6 @@ app = FastAPI(title="PolicyPilot")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "http://localhost:5173",
-        
-        "http://localhost:3000",
     
         "https://policy-pilot-yclm.vercel.app"
     ],
