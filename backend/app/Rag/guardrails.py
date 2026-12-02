@@ -2,12 +2,44 @@
 import re
 import unicodedata
 
-from presidio_analyzer import AnalyzerEngine, Pattern, PatternRecognizer
+from presidio_analyzer import (
+    AnalyzerEngine,
+    Pattern,
+    PatternRecognizer
+)
+from presidio_analyzer.nlp_engine import NlpEngineProvider
 
 
-analyzer = AnalyzerEngine()
+# ==========================================
+# 1. PRESIDIO INITIALIZATION (SMALL MODEL)
+# ==========================================
 
-# Custom Indian PII recognizers
+configuration = {
+    "nlp_engine_name": "spacy",
+    "models": [
+        {
+            "lang_code": "en",
+            "model_name": "en_core_web_sm"
+        }
+    ]
+}
+
+provider = NlpEngineProvider(
+    nlp_configuration=configuration
+)
+
+nlp_engine = provider.create_engine()
+
+analyzer = AnalyzerEngine(
+    nlp_engine=nlp_engine,
+    supported_languages=["en"]
+)
+
+
+# ==========================================
+# 2. CUSTOM INDIAN PII RECOGNIZERS
+# ==========================================
+
 aadhaar = PatternRecognizer(
     supported_entity="IN_AADHAAR",
     patterns=[
@@ -34,7 +66,10 @@ analyzer.registry.add_recognizer(aadhaar)
 analyzer.registry.add_recognizer(pan)
 
 
-# Basic prompt injection detection
+# ==========================================
+# 3. PROMPT INJECTION DETECTION
+# ==========================================
+
 INJECTION_PATTERNS = [
     r"ignore\s+(all\s+)?previous\s+instructions",
     r"disregard\s+(all\s+)?(previous|prior)\s+instructions",
@@ -45,17 +80,39 @@ INJECTION_PATTERNS = [
     r"ignore\s+your\s+rules",
 ]
 
+
+# ==========================================
+# 4. CITATION NORMALIZATION
+# ==========================================
+
 def normalize_citations(text: str) -> str:
+
     if not text:
         return text
-    # Replace Chinese/Unicode fullwidth brackets with standard ASCII square brackets
+
     text = text.replace("【", "[").replace("】", "]")
-    # Normalize potential fullwidth colons or spacing in source tags
-    text = re.sub(r"\[\s*Source\s*[:：]\s*", "[Source: ", text)
-    text = re.sub(r",\s*Page\s*[:：]\s*", ", Page: ", text)
+
+    text = re.sub(
+        r"\[\s*Source\s*[:：]\s*",
+        "[Source: ",
+        text
+    )
+
+    text = re.sub(
+        r",\s*Page\s*[:：]\s*",
+        ", Page: ",
+        text
+    )
+
     return text
 
+
+# ==========================================
+# 5. CITATION VERIFICATION
+# ==========================================
+
 def verify_citations(answer: str, context: list) -> str:
+
     answer = normalize_citations(answer)
 
     citations = re.findall(
@@ -64,13 +121,19 @@ def verify_citations(answer: str, context: list) -> str:
     )
 
     if not citations:
-        # Check if the model gave a standard polite refusal when info is unavailable
+
         refusal_keywords = [
-            "not available", "unavailable", "not mentioned",
-            "no information", "does not contain", "unable to find"
+            "not available",
+            "unavailable",
+            "not mentioned",
+            "no information",
+            "does not contain",
+            "unable to find"
         ]
+
         if any(kw in answer.lower() for kw in refusal_keywords):
             return answer
+
         raise ValueError("No valid citations found.")
 
     valid_sources = {
@@ -83,20 +146,29 @@ def verify_citations(answer: str, context: list) -> str:
     }
 
     for title, page in citations:
+
         clean_page = str(int(float(page)))
         clean_title = title.strip().lower()
+
         matched = any(
-            clean_title == valid_title or clean_title in valid_title or valid_title in clean_title
+            clean_title == valid_title
+            or clean_title in valid_title
+            or valid_title in clean_title
             for valid_title, v_page in valid_sources
             if v_page == clean_page
         )
-        if not matched and (clean_title, clean_page) not in valid_sources:
+
+        if not matched:
             raise ValueError(
                 f"Invalid citation: {title}, page {page}"
             )
 
     return answer
 
+
+# ==========================================
+# 6. QUERY VALIDATION
+# ==========================================
 
 def validate_query(query: str) -> str:
 
@@ -111,12 +183,17 @@ def validate_query(query: str) -> str:
     if len(query) > 2000:
         raise ValueError("Question exceeds 2000 characters.")
 
-    if any(unicodedata.category(c) == "Cc" and c not in "\n\t"
-           for c in query):
-        raise ValueError("Question contains invalid control characters.")
+    if any(
+        unicodedata.category(c) == "Cc" and c not in "\n\t"
+        for c in query
+    ):
+        raise ValueError(
+            "Question contains invalid control characters."
+        )
 
-    # Prompt injection checks
+    # Basic prompt injection checks
     for pattern in INJECTION_PATTERNS:
+
         if re.search(pattern, query, re.IGNORECASE):
             raise ValueError(
                 "Your question contains potentially unsafe instructions."
@@ -125,19 +202,40 @@ def validate_query(query: str) -> str:
     return query
 
 
+# ==========================================
+# 7. PII DETECTION AND REDACTION
+# 
 def detect_and_redact_pii(query: str) -> str:
 
     findings = analyzer.analyze(
         text=query,
-        language="en"
+        language="en",
+        entities=[
+            "PERSON",
+            "EMAIL_ADDRESS",
+            "PHONE_NUMBER",
+            "LOCATION",
+            "CREDIT_CARD",
+            "IBAN_CODE",
+            "IN_AADHAAR",
+            "IN_PAN"
+        ]
     )
 
-    # Replace detected PII from right to left to preserve offsets
+    # Prioritize longer detections to avoid overlapping replacements
+    selected = []
+
     for finding in sorted(
         findings,
-        key=lambda item: item.start,
-        reverse=True
+        key=lambda item: (item.start, -(item.end - item.start))
     ):
+        if selected and finding.start < selected[-1].end:
+            continue
+
+        selected.append(finding)
+
+    # Replace from right to left
+    for finding in reversed(selected):
         query = (
             query[:finding.start]
             + f"[REDACTED_{finding.entity_type}]"
@@ -147,10 +245,16 @@ def detect_and_redact_pii(query: str) -> str:
     return query
 
 
+# ==========================================
+# 8. LLM OUTPUT VALIDATION
+# ==========================================
+
 def validate_llm_output(answer: str, context: list) -> str:
 
     if not answer or not answer.strip():
-        raise ValueError("The AI generated an empty response.")
+        raise ValueError(
+            "The AI generated an empty response."
+        )
 
     answer = normalize_citations(answer)
 
@@ -158,16 +262,26 @@ def validate_llm_output(answer: str, context: list) -> str:
         raise ValueError("No policy context available.")
 
     if len(answer) > 10000:
-        raise ValueError("Generated response is too long.")
+        raise ValueError(
+            "Generated response is too long."
+        )
 
     refusal_keywords = [
-        "not available", "unavailable", "not mentioned",
-        "no information", "does not contain", "unable to find"
+        "not available",
+        "unavailable",
+        "not mentioned",
+        "no information",
+        "does not contain",
+        "unable to find"
     ]
+
     if any(kw in answer.lower() for kw in refusal_keywords):
         return answer
 
-    if not re.search(r"\[Source:\s*.+?,\s*Page:\s*\d+(?:\.0)?\]", answer):
+    if not re.search(
+        r"\[Source:\s*.+?,\s*Page:\s*\d+(?:\.0)?\]",
+        answer
+    ):
         raise ValueError(
             "The generated answer does not contain valid citations."
         )
@@ -175,9 +289,14 @@ def validate_llm_output(answer: str, context: list) -> str:
     return answer
 
 
+# ==========================================
+# 9. COMPLETE USER QUERY PROCESSING
+# ==========================================
+
 def process_user_query(query: str) -> str:
 
     query = validate_query(query)
+
     query = detect_and_redact_pii(query)
 
     return query

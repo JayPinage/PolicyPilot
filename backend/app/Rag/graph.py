@@ -1,4 +1,5 @@
 
+import asyncio
 from typing import TypedDict, List
 
 from langchain_openai import ChatOpenAI
@@ -19,6 +20,10 @@ from app.Rag.guardrails import (
     validate_llm_output,
     verify_citations
 )
+
+
+from langchain_core.messages import SystemMessage, HumanMessage
+from openai import RateLimitError
 
 from app.config import settings
 from app.Prompt.system import SYSTEMPROMPT
@@ -91,50 +96,50 @@ def input_guardrail_node(state: RAGState):
     capture_input=False,
     capture_output=False
 )
+
+
+
+
 async def rewrite_query_node(state: RAGState):
 
+    # Keep only the last 4 messages
     history = "\n".join(
         f"{msg['role']}: {msg['content']}"
-        for msg in state.get("chat_history", [])
+        for msg in state.get("chat_history", [])[-4:]
     )
 
-    response = await llm.ainvoke([
-        SystemMessage(content="""
-You are a search query rewriting assistant.
+    messages = [
+        SystemMessage(content=(
+            "Rewrite the latest user question as a standalone "
+            "search query using conversation history. "
+            "Resolve references, preserve intent, include "
+            "relevant HR policy terminology. "
+            "Return only the rewritten query."
+        )),
+        HumanMessage(content=(
+            f"History:\n{history}\n"
+            f"Latest question: {state['question']}"
+        ))
+    ]
 
-Convert the user's latest question into a standalone
-search query using the conversation history.
+    for attempt in range(3):
+        try:
+            response = await llm.ainvoke(messages)
 
-Rules:
-- Resolve references such as it, that and they.
-- Preserve the user's original intent.
-- Include relevant HR policy terminology.
-- Do not answer the question.
-- Return only the rewritten search query.
-"""),
-        HumanMessage(content=f"""
-Conversation history:
-{history}
+            if response.usage_metadata:
+                record_token_usage(response.usage_metadata)
 
-Latest question:
-{state['question']}
+            search_query = response.content.strip()
 
-Rewritten search query:
-""")
-    ])
+            return {
+                "search_query": search_query or state["question"]
+            }
 
-    # Track rewriting token usage
-    if response.usage_metadata:
-        record_token_usage(response.usage_metadata)
+        except RateLimitError:
+            if attempt == 2:
+                return {"search_query": state["question"]}
 
-    search_query = response.content.strip()
-
-    if not search_query:
-        search_query = state["question"]
-
-    return {
-        "search_query": search_query
-    }
+            await asyncio.sleep(2 ** (attempt + 1))
 
 
 # 3. Hybrid retrieval + RRF + reranking

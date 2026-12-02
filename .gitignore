@@ -1,11 +1,32 @@
-backend/.env
-backend/.venv312
-backend/app/api/__pycache__
-.vscode
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
 __pycache__/
-*.pyc
-frontend/.env
-frontend/package-lock.json
-frontend/package.json
-frontend/tsconfig.node.json
-frontend/node_modules
+*.py[cod]
+*.egg-info/
+.venv/
+.venv312/
+venv/
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs and testing
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,277 @@
+config,id,category,difficulty,gold,retrieved_pages,hit@1,hit@3,hit@5,mrr
+semantic,PP-001,leave_policy,medium,[35],"[35, 138, 125, 46, 44]",1,1,1,1.0
+semantic,PP-002,leave_policy,hard,[35],"[35, 125, 44, 138, 46]",1,1,1,1.0
+semantic,PP-003,leave_policy,easy,[35],"[35, 45, 35, 43, 35]",1,1,1,1.0
+semantic,PP-004,leave_policy,medium,[35],"[34, 35, 44, 34, 38]",0,1,1,0.5
+semantic,PP-005,leave_policy,hard,[35],"[35, 36, 36, 125, 35]",1,1,1,1.0
+semantic,PP-006,leave_policy,easy,[35],"[35, 31, 38, 31, 32]",1,1,1,1.0
+semantic,PP-007,leave_policy,medium,[35],"[31, 31, 35, 32, 36]",0,1,1,0.3333333333333333
+semantic,PP-008,leave_policy,hard,"[32, 35, 37]","[31, 31, 32, 35, 34]",0,1,1,0.3333333333333333
+semantic,PP-009,leave_policy,easy,[35],"[35, 35, 36, 36, 38]",1,1,1,1.0
+semantic,PP-010,leave_policy,medium,[35],"[35, 35, 36, 36, 32]",1,1,1,1.0
+semantic,PP-011,leave_policy,hard,[35],"[35, 32, 45, 36, 36]",1,1,1,1.0
+semantic,PP-012,leave_policy,easy,"[33, 35, 36]","[35, 32, 35, 36, 36]",1,1,1,1.0
+semantic,PP-013,leave_policy,medium,[114],"[35, 32, 34, 36, 35]",0,0,0,0.0
+semantic,PP-014,leave_policy,hard,[35],"[38, 32, 32, 35, 45]",0,0,1,0.25
+semantic,PP-015,leave_policy,easy,[35],"[32, 35, 38, 32, 38]",0,1,1,0.5
+semantic,PP-016,leave_policy,medium,"[33, 34, 115]","[32, 38, 32, 32, 34]",0,0,1,0.2
+semantic,PP-017,leave_policy,hard,"[34, 35, 37]","[32, 32, 32, 34, 31]",0,0,1,0.25
+semantic,PP-018,leave_policy,easy,[35],"[35, 35, 36, 36, 32]",1,1,1,1.0
+semantic,PP-019,leave_policy,medium,[35],"[32, 35, 38, 36, 35]",0,1,1,0.5
+semantic,PP-020,leave_policy,hard,"[33, 35, 36]","[36, 32, 37, 34, 31]",1,1,1,1.0
+semantic,PP-021,leave_policy,easy,[114],"[32, 34, 31, 31, 36]",0,0,0,0.0
+semantic,PP-022,leave_entitlement,medium,[34],"[32, 34, 34, 32, 38]",0,1,1,0.5
+semantic,PP-023,leave_entitlement,hard,[34],"[34, 34, 32, 32, 38]",1,1,1,1.0
+semantic,PP-024,leave_entitlement,easy,[32],"[34, 34, 32, 38, 32]",0,1,1,0.3333333333333333
+semantic,PP-025,leave_entitlement,medium,[34],"[34, 34, 32, 32, 38]",1,1,1,1.0
+semantic,PP-026,leave_entitlement,hard,[34],"[34, 34, 32, 32, 38]",1,1,1,1.0
+semantic,PP-027,leave_entitlement,easy,"[32, 34]","[32, 31, 32, 38, 34]",1,1,1,1.0
+semantic,PP-028,leave_entitlement,medium,[34],"[36, 34, 34, 34, 31]",0,1,1,0.5
+semantic,PP-029,leave_entitlement,hard,[34],"[31, 34, 31, 32, 34]",0,1,1,0.5
+semantic,PP-030,travel_expenses,easy,[54],"[55, 55, 54, 28, 55]",0,1,1,0.3333333333333333
+semantic,PP-031,travel_expenses,medium,[54],"[34, 38, 54, 35, 43]",0,1,1,0.3333333333333333
+semantic,PP-032,travel_expenses,hard,[54],"[54, 35, 35, 43, 34]",1,1,1,1.0
+semantic,PP-033,travel_expenses,easy,[54],"[54, 35, 8, 40, 48]",1,1,1,1.0
+semantic,PP-034,travel_expenses,medium,[48],"[54, 48, 8, 7, 39]",0,1,1,0.5
+semantic,PP-035,travel_expenses,hard,[54],"[7, 7, 54, 39, 35]",0,1,1,0.3333333333333333
+semantic,PP-036,travel_expenses,easy,[54],"[39, 54, 37, 35, 39]",0,1,1,0.5
+semantic,PP-037,travel_expenses,medium,[54],"[7, 7, 7, 8, 3]",0,0,0,0.0
+semantic,PP-038,travel_expenses,hard,"[43, 54, 55]","[54, 8, 44, 43, 7]",1,1,1,1.0
+semantic,PP-039,travel_expenses,easy,[54],"[38, 34, 34, 35, 54]",0,0,1,0.2
+semantic,PP-040,travel_expenses,medium,[54],"[54, 34, 49, 53, 51]",1,1,1,1.0
+semantic,PP-041,travel_expenses,hard,[54],"[54, 35, 4, 9, 38]",1,1,1,1.0
+semantic,PP-042,travel_expenses,easy,[54],"[54, 38, 26, 35, 9]",1,1,1,1.0
+semantic,PP-043,travel_expenses,medium,[54],"[54, 54, 39, 34, 9]",1,1,1,1.0
+semantic,PP-044,travel_expenses,hard,"[7, 54, 130]","[130, 28, 54, 43, 39]",1,1,1,1.0
+semantic,PP-045,employment_induction,easy,"[62, 137]","[49, 136, 136, 50, 63]",0,0,0,0.0
+semantic,PP-046,employment_induction,medium,[63],"[65, 64, 73, 5, 50]",0,0,0,0.0
+semantic,PP-047,employment_induction,hard,[63],"[63, 63, 62, 138, 47]",1,1,1,1.0
+semantic,PP-048,employment_induction,easy,[63],"[63, 63, 62, 23, 62]",1,1,1,1.0
+semantic,PP-049,employment_induction,medium,[63],"[63, 33, 61, 62, 64]",1,1,1,1.0
+semantic,PP-050,employment_induction,hard,"[38, 136]","[63, 64, 87, 33, 87]",0,0,0,0.0
+semantic,PP-051,employment_induction,easy,"[32, 63]","[61, 63, 49, 61, 136]",0,1,1,0.5
+semantic,PP-052,employment_induction,medium,"[64, 87]","[64, 85, 87, 87, 8]",1,1,1,1.0
+semantic,PP-053,DEF_general,hard,[11],"[83, 73, 87, 11, 124]",0,0,1,0.25
+semantic,PP-054,DEF_general,easy,[11],"[11, 60, 11, 23, 73]",1,1,1,1.0
+semantic,PP-055,DEF_general,medium,[11],"[11, 23, 83, 60, 87]",1,1,1,1.0
+semantic,PP-056,DEF_general,hard,"[11, 62]","[3, 61, 2, 63, 72]",0,0,0,0.0
+semantic,PP-057,DEF_general,easy,[19],"[60, 119, 73, 83, 120]",0,0,0,0.0
+semantic,PP-058,DEF_general,medium,[19],"[60, 119, 73, 120, 83]",0,0,0,0.0
+semantic,PP-059,DEF_general,hard,"[64, 87]","[73, 87, 87, 60, 64]",0,1,1,0.5
+semantic,PP-060,IT_security,easy,[2],"[2, 1, 3, 3, 2]",1,1,1,1.0
+semantic,PP-061,IT_security,medium,"[3, 7]","[2, 1, 3, 2, 8]",0,1,1,0.3333333333333333
+semantic,PP-062,IT_security,hard,[3],"[2, 1, 14, 3, 3]",0,0,1,0.25
+semantic,PP-063,IT_security,easy,[2],"[2, 1, 3, 11, 13]",1,1,1,1.0
+semantic,PP-064,IT_security,medium,[2],"[2, 1, 3, 11, 2]",1,1,1,1.0
+semantic,PP-065,IT_security,hard,[3],"[3, 1, 2, 3, 11]",1,1,1,1.0
+semantic,PP-066,IT_security,easy,[4],"[4, 2, 13, 13, 1]",1,1,1,1.0
+semantic,PP-067,IT_security,medium,[4],"[2, 4, 3, 11, 1]",0,1,1,0.5
+semantic,PP-068,IT_security,hard,[5],"[2, 5, 11, 1, 7]",0,1,1,0.5
+semantic,PP-069,IT_security,easy,[4],"[4, 2, 3, 1, 14]",1,1,1,1.0
+semantic,PP-070,IT_security,medium,[5],"[5, 2, 3, 1, 5]",1,1,1,1.0
+semantic,PP-071,IT_security,hard,[5],"[5, 2, 5, 1, 11]",1,1,1,1.0
+semantic,PP-072,IT_security,easy,[6],"[6, 10, 7, 8, 10]",1,1,1,1.0
+semantic,PP-073,IT_security,medium,[7],"[2, 2, 3, 2, 85]",0,0,0,0.0
+semantic,PP-074,Amherst_travel,hard,[3],"[1, 5, 10, 8, 3]",0,0,1,0.2
+semantic,PP-075,Amherst_travel,easy,[4],"[1, 5, 34, 39, 4]",0,0,1,0.2
+semantic,PP-076,Amherst_travel,medium,[4],"[1, 5, 4, 10, 7]",0,1,1,0.3333333333333333
+semantic,PP-077,Amherst_travel,hard,[4],"[7, 4, 55, 43, 55]",0,1,1,0.5
+semantic,PP-078,Amherst_travel,easy,[4],"[35, 54, 4, 34, 7]",0,1,1,0.3333333333333333
+semantic,PP-079,Amherst_travel,medium,[4],"[5, 6, 4, 6, 41]",0,1,1,0.3333333333333333
+semantic,PP-080,Amherst_travel,hard,[5],"[5, 6, 5, 41, 41]",1,1,1,1.0
+semantic,PP-081,Amherst_travel,easy,[5],"[5, 1, 6, 7, 10]",1,1,1,1.0
+semantic,PP-082,Amherst_travel,medium,[7],"[1, 7, 7, 5, 10]",0,1,1,0.5
+semantic,PP-083,Amherst_travel,hard,[7],"[7, 7, 8, 10, 8]",1,1,1,1.0
+semantic,PP-084,Amherst_travel,easy,[7],"[1, 5, 7, 7, 10]",0,1,1,0.3333333333333333
+semantic,PP-085,Amherst_travel,medium,[8],"[40, 23, 43, 35, 8]",0,0,1,0.2
+semantic,PP-086,Amherst_travel,hard,[8],"[8, 8, 9, 7, 40]",1,1,1,1.0
+semantic,PP-087,Amherst_travel,easy,[8],"[8, 8, 9, 54, 7]",1,1,1,1.0
+semantic,PP-088,Amherst_travel,medium,[8],"[8, 7, 8, 43, 2]",1,1,1,1.0
+semantic,PP-089,Amherst_travel,hard,[9],"[9, 7, 4, 39, 34]",1,1,1,1.0
+semantic,PP-090,Amherst_travel,easy,[9],"[9, 40, 35, 54, 8]",1,1,1,1.0
+semantic,PP-091,Amherst_travel,medium,[9],"[9, 7, 8, 7, 39]",1,1,1,1.0
+semantic,PP-092,Amherst_travel,hard,[9],"[9, 32, 54, 33, 54]",1,1,1,1.0
+hybrid_rrf,PP-001,leave_policy,medium,[35],"[138, 35, 63, 44, 63]",0,1,1,0.5
+hybrid_rrf,PP-002,leave_policy,hard,[35],"[35, 138, 63, 31, 44]",1,1,1,1.0
+hybrid_rrf,PP-003,leave_policy,easy,[35],"[45, 35, 35, 43, 31]",0,1,1,0.5
+hybrid_rrf,PP-004,leave_policy,medium,[35],"[35, 25, 26, 44, 34]",1,1,1,1.0
+hybrid_rrf,PP-005,leave_policy,hard,[35],"[35, 35, 31, 36, 31]",1,1,1,1.0
+hybrid_rrf,PP-006,leave_policy,easy,[35],"[35, 31, 31, 38, 35]",1,1,1,1.0
+hybrid_rrf,PP-007,leave_policy,medium,[35],"[31, 35, 31, 37, 36]",0,1,1,0.5
+hybrid_rrf,PP-008,leave_policy,hard,"[32, 35, 37]","[31, 35, 31, 32, 36]",0,1,1,0.5
+hybrid_rrf,PP-009,leave_policy,easy,[35],"[35, 35, 36, 32, 36]",1,1,1,1.0
+hybrid_rrf,PP-010,leave_policy,medium,[35],"[35, 35, 32, 31, 38]",1,1,1,1.0
+hybrid_rrf,PP-011,leave_policy,hard,[35],"[32, 35, 36, 29, 36]",0,1,1,0.5
+hybrid_rrf,PP-012,leave_policy,easy,"[33, 35, 36]","[35, 32, 35, 37, 36]",1,1,1,1.0
+hybrid_rrf,PP-013,leave_policy,medium,[114],"[35, 32, 35, 34, 36]",0,0,0,0.0
+hybrid_rrf,PP-014,leave_policy,hard,[35],"[38, 32, 115, 45, 32]",0,0,0,0.0
+hybrid_rrf,PP-015,leave_policy,easy,[35],"[38, 35, 32, 38, 32]",0,1,1,0.5
+hybrid_rrf,PP-016,leave_policy,medium,"[33, 34, 115]","[32, 38, 35, 37, 32]",0,0,0,0.0
+hybrid_rrf,PP-017,leave_policy,hard,"[34, 35, 37]","[32, 32, 35, 34, 32]",0,1,1,0.3333333333333333
+hybrid_rrf,PP-018,leave_policy,easy,[35],"[35, 35, 36, 32, 37]",1,1,1,1.0
+hybrid_rrf,PP-019,leave_policy,medium,[35],"[32, 35, 38, 31, 34]",0,1,1,0.5
+hybrid_rrf,PP-020,leave_policy,hard,"[33, 35, 36]","[37, 32, 36, 33, 35]",0,1,1,0.3333333333333333
+hybrid_rrf,PP-021,leave_policy,easy,[114],"[32, 34, 37, 35, 36]",0,0,0,0.0
+hybrid_rrf,PP-022,leave_entitlement,medium,[34],"[32, 34, 38, 32, 31]",0,1,1,0.5
+hybrid_rrf,PP-023,leave_entitlement,hard,[34],"[34, 34, 32, 32, 33]",1,1,1,1.0
+hybrid_rrf,PP-024,leave_entitlement,easy,[32],"[32, 34, 32, 32, 33]",1,1,1,1.0
+hybrid_rrf,PP-025,leave_entitlement,medium,[34],"[34, 34, 32, 32, 32]",1,1,1,1.0
+hybrid_rrf,PP-026,leave_entitlement,hard,[34],"[34, 34, 32, 32, 115]",1,1,1,1.0
+hybrid_rrf,PP-027,leave_entitlement,easy,"[32, 34]","[31, 32, 38, 38, 34]",0,1,1,0.5
+hybrid_rrf,PP-028,leave_entitlement,medium,[34],"[36, 34, 34, 31, 31]",0,1,1,0.5
+hybrid_rrf,PP-029,leave_entitlement,hard,[34],"[31, 31, 34, 35, 32]",0,1,1,0.3333333333333333
+hybrid_rrf,PP-030,travel_expenses,easy,[54],"[54, 55, 28, 55, 37]",1,1,1,1.0
+hybrid_rrf,PP-031,travel_expenses,medium,[54],"[54, 34, 35, 55, 43]",1,1,1,1.0
+hybrid_rrf,PP-032,travel_expenses,hard,[54],"[54, 35, 55, 43, 54]",1,1,1,1.0
+hybrid_rrf,PP-033,travel_expenses,easy,[54],"[54, 35, 48, 40, 8]",1,1,1,1.0
+hybrid_rrf,PP-034,travel_expenses,medium,[48],"[54, 48, 39, 7, 7]",0,1,1,0.5
+hybrid_rrf,PP-035,travel_expenses,hard,[54],"[7, 54, 39, 7, 35]",0,1,1,0.5
+hybrid_rrf,PP-036,travel_expenses,easy,[54],"[54, 43, 35, 37, 44]",1,1,1,1.0
+hybrid_rrf,PP-037,travel_expenses,medium,[54],"[7, 54, 7, 3, 55]",0,1,1,0.5
+hybrid_rrf,PP-038,travel_expenses,hard,"[43, 54, 55]","[54, 44, 8, 43, 55]",1,1,1,1.0
+hybrid_rrf,PP-039,travel_expenses,easy,[54],"[38, 54, 35, 54, 34]",0,1,1,0.5
+hybrid_rrf,PP-040,travel_expenses,medium,[54],"[54, 34, 53, 35, 38]",1,1,1,1.0
+hybrid_rrf,PP-041,travel_expenses,hard,[54],"[54, 4, 4, 9, 38]",1,1,1,1.0
+hybrid_rrf,PP-042,travel_expenses,easy,[54],"[54, 38, 87, 4, 9]",1,1,1,1.0
+hybrid_rrf,PP-043,travel_expenses,medium,[54],"[54, 54, 9, 39, 35]",1,1,1,1.0
+hybrid_rrf,PP-044,travel_expenses,hard,"[7, 54, 130]","[130, 54, 28, 38, 39]",1,1,1,1.0
+hybrid_rrf,PP-045,employment_induction,easy,"[62, 137]","[49, 136, 65, 73, 61]",0,0,0,0.0
+hybrid_rrf,PP-046,employment_induction,medium,[63],"[64, 73, 65, 49, 61]",0,0,0,0.0
+hybrid_rrf,PP-047,employment_induction,hard,[63],"[63, 63, 62, 62, 138]",1,1,1,1.0
+hybrid_rrf,PP-048,employment_induction,easy,[63],"[63, 63, 62, 62, 23]",1,1,1,1.0
+hybrid_rrf,PP-049,employment_induction,medium,[63],"[63, 33, 61, 64, 61]",1,1,1,1.0
+hybrid_rrf,PP-050,employment_induction,hard,"[38, 136]","[63, 22, 87, 88, 64]",0,0,0,0.0
+hybrid_rrf,PP-051,employment_induction,easy,"[32, 63]","[61, 49, 63, 61, 136]",0,1,1,0.3333333333333333
+hybrid_rrf,PP-052,employment_induction,medium,"[64, 87]","[65, 73, 64, 49, 85]",0,1,1,0.3333333333333333
+hybrid_rrf,PP-053,DEF_general,hard,[11],"[83, 109, 73, 134, 87]",0,0,0,0.0
+hybrid_rrf,PP-054,DEF_general,easy,[11],"[11, 11, 60, 87, 59]",1,1,1,1.0
+hybrid_rrf,PP-055,DEF_general,medium,[11],"[11, 83, 99, 23, 59]",1,1,1,1.0
+hybrid_rrf,PP-056,DEF_general,hard,"[11, 62]","[3, 11, 61, 63, 2]",0,1,1,0.5
+hybrid_rrf,PP-057,DEF_general,easy,[19],"[134, 60, 140, 119, 49]",0,0,0,0.0
+hybrid_rrf,PP-058,DEF_general,medium,[19],"[134, 73, 60, 10, 119]",0,0,0,0.0
+hybrid_rrf,PP-059,DEF_general,hard,"[64, 87]","[73, 64, 49, 87, 87]",0,1,1,0.5
+hybrid_rrf,PP-060,IT_security,easy,[2],"[2, 1, 2, 3, 8]",1,1,1,1.0
+hybrid_rrf,PP-061,IT_security,medium,"[3, 7]","[3, 2, 2, 11, 8]",1,1,1,1.0
+hybrid_rrf,PP-062,IT_security,hard,[3],"[3, 11, 3, 2, 14]",1,1,1,1.0
+hybrid_rrf,PP-063,IT_security,easy,[2],"[3, 1, 2, 2, 8]",0,1,1,0.3333333333333333
+hybrid_rrf,PP-064,IT_security,medium,[2],"[11, 3, 8, 14, 2]",0,0,1,0.2
+hybrid_rrf,PP-065,IT_security,hard,[3],"[3, 3, 2, 4, 11]",1,1,1,1.0
+hybrid_rrf,PP-066,IT_security,easy,[4],"[4, 3, 2, 12, 14]",1,1,1,1.0
+hybrid_rrf,PP-067,IT_security,medium,[4],"[4, 3, 2, 3, 14]",1,1,1,1.0
+hybrid_rrf,PP-068,IT_security,hard,[5],"[5, 11, 7, 2, 5]",1,1,1,1.0
+hybrid_rrf,PP-069,IT_security,easy,[4],"[3, 3, 14, 12, 4]",0,0,1,0.2
+hybrid_rrf,PP-070,IT_security,medium,[5],"[5, 3, 5, 11, 3]",1,1,1,1.0
+hybrid_rrf,PP-071,IT_security,hard,[5],"[5, 5, 3, 11, 4]",1,1,1,1.0
+hybrid_rrf,PP-072,IT_security,easy,[6],"[6, 8, 2, 4, 10]",1,1,1,1.0
+hybrid_rrf,PP-073,IT_security,medium,[7],"[2, 8, 8, 8, 2]",0,0,0,0.0
+hybrid_rrf,PP-074,Amherst_travel,hard,[3],"[5, 1, 10, 6, 4]",0,0,0,0.0
+hybrid_rrf,PP-075,Amherst_travel,easy,[4],"[4, 1, 5, 10, 34]",1,1,1,1.0
+hybrid_rrf,PP-076,Amherst_travel,medium,[4],"[4, 1, 5, 10, 6]",1,1,1,1.0
+hybrid_rrf,PP-077,Amherst_travel,hard,[4],"[4, 7, 55, 5, 43]",1,1,1,1.0
+hybrid_rrf,PP-078,Amherst_travel,easy,[4],"[4, 54, 34, 35, 41]",1,1,1,1.0
+hybrid_rrf,PP-079,Amherst_travel,medium,[4],"[5, 6, 6, 4, 5]",0,0,1,0.25
+hybrid_rrf,PP-080,Amherst_travel,hard,[5],"[5, 5, 6, 5, 41]",1,1,1,1.0
+hybrid_rrf,PP-081,Amherst_travel,easy,[5],"[5, 1, 5, 5, 7]",1,1,1,1.0
+hybrid_rrf,PP-082,Amherst_travel,medium,[7],"[1, 7, 7, 10, 5]",0,1,1,0.5
+hybrid_rrf,PP-083,Amherst_travel,hard,[7],"[7, 8, 7, 8, 7]",1,1,1,1.0
+hybrid_rrf,PP-084,Amherst_travel,easy,[7],"[7, 8, 1, 5, 7]",1,1,1,1.0
+hybrid_rrf,PP-085,Amherst_travel,medium,[8],"[40, 8, 40, 9, 23]",0,1,1,0.5
+hybrid_rrf,PP-086,Amherst_travel,hard,[8],"[8, 9, 55, 4, 35]",1,1,1,1.0
+hybrid_rrf,PP-087,Amherst_travel,easy,[8],"[8, 9, 8, 54, 35]",1,1,1,1.0
+hybrid_rrf,PP-088,Amherst_travel,medium,[8],"[8, 8, 2, 7, 3]",1,1,1,1.0
+hybrid_rrf,PP-089,Amherst_travel,hard,[9],"[4, 9, 7, 9, 8]",0,1,1,0.5
+hybrid_rrf,PP-090,Amherst_travel,easy,[9],"[9, 40, 2, 8, 8]",1,1,1,1.0
+hybrid_rrf,PP-091,Amherst_travel,medium,[9],"[9, 8, 7, 9, 7]",1,1,1,1.0
+hybrid_rrf,PP-092,Amherst_travel,hard,[9],"[9, 54, 32, 64, 54]",1,1,1,1.0
+hybrid_rrf_rerank,PP-001,leave_policy,medium,[35],"[35, 63, 44, 45, 31]",1,1,1,1.0
+hybrid_rrf_rerank,PP-002,leave_policy,hard,[35],"[35, 44, 31, 63, 44]",1,1,1,1.0
+hybrid_rrf_rerank,PP-003,leave_policy,easy,[35],"[45, 35, 43, 35, 46]",0,1,1,0.5
+hybrid_rrf_rerank,PP-004,leave_policy,medium,[35],"[35, 115, 38, 26, 44]",1,1,1,1.0
+hybrid_rrf_rerank,PP-005,leave_policy,hard,[35],"[35, 35, 36, 36, 31]",1,1,1,1.0
+hybrid_rrf_rerank,PP-006,leave_policy,easy,[35],"[35, 35, 36, 37, 36]",1,1,1,1.0
+hybrid_rrf_rerank,PP-007,leave_policy,medium,[35],"[37, 36, 31, 31, 36]",0,0,0,0.0
+hybrid_rrf_rerank,PP-008,leave_policy,hard,"[32, 35, 37]","[37, 35, 34, 35, 31]",1,1,1,1.0
+hybrid_rrf_rerank,PP-009,leave_policy,easy,[35],"[35, 35, 36, 36, 37]",1,1,1,1.0
+hybrid_rrf_rerank,PP-010,leave_policy,medium,[35],"[35, 35, 32, 36, 31]",1,1,1,1.0
+hybrid_rrf_rerank,PP-011,leave_policy,hard,[35],"[32, 29, 35, 36, 36]",0,1,1,0.3333333333333333
+hybrid_rrf_rerank,PP-012,leave_policy,easy,"[33, 35, 36]","[35, 32, 37, 35, 36]",1,1,1,1.0
+hybrid_rrf_rerank,PP-013,leave_policy,medium,[114],"[35, 34, 32, 29, 35]",0,0,0,0.0
+hybrid_rrf_rerank,PP-014,leave_policy,hard,[35],"[37, 35, 25, 38, 32]",0,1,1,0.5
+hybrid_rrf_rerank,PP-015,leave_policy,easy,[35],"[35, 38, 115, 32, 32]",1,1,1,1.0
+hybrid_rrf_rerank,PP-016,leave_policy,medium,"[33, 34, 115]","[35, 37, 32, 32, 33]",0,0,1,0.2
+hybrid_rrf_rerank,PP-017,leave_policy,hard,"[34, 35, 37]","[32, 35, 34, 33, 43]",0,1,1,0.5
+hybrid_rrf_rerank,PP-018,leave_policy,easy,[35],"[35, 36, 36, 35, 37]",1,1,1,1.0
+hybrid_rrf_rerank,PP-019,leave_policy,medium,[35],"[35, 32, 34, 34, 36]",1,1,1,1.0
+hybrid_rrf_rerank,PP-020,leave_policy,hard,"[33, 35, 36]","[35, 36, 37, 33, 34]",1,1,1,1.0
+hybrid_rrf_rerank,PP-021,leave_policy,easy,[114],"[32, 35, 34, 33, 36]",0,0,0,0.0
+hybrid_rrf_rerank,PP-022,leave_entitlement,medium,[34],"[32, 34, 32, 31, 38]",0,1,1,0.5
+hybrid_rrf_rerank,PP-023,leave_entitlement,hard,[34],"[34, 34, 32, 32, 31]",1,1,1,1.0
+hybrid_rrf_rerank,PP-024,leave_entitlement,easy,[32],"[34, 34, 32, 32, 32]",0,1,1,0.3333333333333333
+hybrid_rrf_rerank,PP-025,leave_entitlement,medium,[34],"[34, 34, 32, 32, 32]",1,1,1,1.0
+hybrid_rrf_rerank,PP-026,leave_entitlement,hard,[34],"[34, 34, 32, 37, 32]",1,1,1,1.0
+hybrid_rrf_rerank,PP-027,leave_entitlement,easy,"[32, 34]","[31, 32, 34, 38, 32]",0,1,1,0.5
+hybrid_rrf_rerank,PP-028,leave_entitlement,medium,[34],"[34, 34, 36, 125, 31]",1,1,1,1.0
+hybrid_rrf_rerank,PP-029,leave_entitlement,hard,[34],"[34, 34, 31, 125, 31]",1,1,1,1.0
+hybrid_rrf_rerank,PP-030,travel_expenses,easy,[54],"[28, 54, 55, 55, 33]",0,1,1,0.5
+hybrid_rrf_rerank,PP-031,travel_expenses,medium,[54],"[54, 34, 35, 43, 38]",1,1,1,1.0
+hybrid_rrf_rerank,PP-032,travel_expenses,hard,[54],"[54, 37, 35, 115, 54]",1,1,1,1.0
+hybrid_rrf_rerank,PP-033,travel_expenses,easy,[54],"[54, 35, 48, 43, 40]",1,1,1,1.0
+hybrid_rrf_rerank,PP-034,travel_expenses,medium,[48],"[54, 48, 32, 39, 35]",0,1,1,0.5
+hybrid_rrf_rerank,PP-035,travel_expenses,hard,[54],"[54, 48, 35, 7, 7]",1,1,1,1.0
+hybrid_rrf_rerank,PP-036,travel_expenses,easy,[54],"[54, 44, 39, 35, 54]",1,1,1,1.0
+hybrid_rrf_rerank,PP-037,travel_expenses,medium,[54],"[54, 54, 44, 55, 37]",1,1,1,1.0
+hybrid_rrf_rerank,PP-038,travel_expenses,hard,"[43, 54, 55]","[54, 44, 55, 34, 8]",1,1,1,1.0
+hybrid_rrf_rerank,PP-039,travel_expenses,easy,[54],"[54, 54, 38, 34, 35]",1,1,1,1.0
+hybrid_rrf_rerank,PP-040,travel_expenses,medium,[54],"[54, 34, 35, 49, 51]",1,1,1,1.0
+hybrid_rrf_rerank,PP-041,travel_expenses,hard,[54],"[54, 4, 4, 43, 9]",1,1,1,1.0
+hybrid_rrf_rerank,PP-042,travel_expenses,easy,[54],"[54, 54, 4, 9, 35]",1,1,1,1.0
+hybrid_rrf_rerank,PP-043,travel_expenses,medium,[54],"[54, 54, 39, 34, 34]",1,1,1,1.0
+hybrid_rrf_rerank,PP-044,travel_expenses,hard,"[7, 54, 130]","[130, 54, 7, 39, 4]",1,1,1,1.0
+hybrid_rrf_rerank,PP-045,employment_induction,easy,"[62, 137]","[59, 61, 73, 49, 64]",0,0,0,0.0
+hybrid_rrf_rerank,PP-046,employment_induction,medium,[63],"[64, 73, 59, 61, 50]",0,0,0,0.0
+hybrid_rrf_rerank,PP-047,employment_induction,hard,[63],"[63, 62, 62, 61, 63]",1,1,1,1.0
+hybrid_rrf_rerank,PP-048,employment_induction,easy,[63],"[63, 23, 63, 62, 59]",1,1,1,1.0
+hybrid_rrf_rerank,PP-049,employment_induction,medium,[63],"[63, 61, 61, 33, 64]",1,1,1,1.0
+hybrid_rrf_rerank,PP-050,employment_induction,hard,"[38, 136]","[63, 87, 87, 64, 88]",0,0,0,0.0
+hybrid_rrf_rerank,PP-051,employment_induction,easy,"[32, 63]","[63, 61, 61, 136, 49]",1,1,1,1.0
+hybrid_rrf_rerank,PP-052,employment_induction,medium,"[64, 87]","[64, 87, 61, 6, 87]",1,1,1,1.0
+hybrid_rrf_rerank,PP-053,DEF_general,hard,[11],"[109, 83, 73, 87, 11]",0,0,1,0.2
+hybrid_rrf_rerank,PP-054,DEF_general,easy,[11],"[11, 11, 120, 59, 59]",1,1,1,1.0
+hybrid_rrf_rerank,PP-055,DEF_general,medium,[11],"[11, 23, 59, 69, 60]",1,1,1,1.0
+hybrid_rrf_rerank,PP-056,DEF_general,hard,"[11, 62]","[11, 91, 63, 63, 22]",1,1,1,1.0
+hybrid_rrf_rerank,PP-057,DEF_general,easy,[19],"[119, 73, 119, 119, 83]",0,0,0,0.0
+hybrid_rrf_rerank,PP-058,DEF_general,medium,[19],"[119, 73, 120, 120, 119]",0,0,0,0.0
+hybrid_rrf_rerank,PP-059,DEF_general,hard,"[64, 87]","[73, 87, 64, 83, 119]",0,1,1,0.5
+hybrid_rrf_rerank,PP-060,IT_security,easy,[2],"[2, 2, 2, 11, 3]",1,1,1,1.0
+hybrid_rrf_rerank,PP-061,IT_security,medium,"[3, 7]","[3, 2, 2, 11, 11]",1,1,1,1.0
+hybrid_rrf_rerank,PP-062,IT_security,hard,[3],"[2, 14, 3, 11, 5]",0,1,1,0.3333333333333333
+hybrid_rrf_rerank,PP-063,IT_security,easy,[2],"[2, 11, 3, 4, 11]",1,1,1,1.0
+hybrid_rrf_rerank,PP-064,IT_security,medium,[2],"[2, 2, 11, 11, 3]",1,1,1,1.0
+hybrid_rrf_rerank,PP-065,IT_security,hard,[3],"[3, 3, 4, 11, 2]",1,1,1,1.0
+hybrid_rrf_rerank,PP-066,IT_security,easy,[4],"[4, 2, 3, 14, 11]",1,1,1,1.0
+hybrid_rrf_rerank,PP-067,IT_security,medium,[4],"[4, 3, 11, 2, 5]",1,1,1,1.0
+hybrid_rrf_rerank,PP-068,IT_security,hard,[5],"[5, 11, 2, 7, 5]",1,1,1,1.0
+hybrid_rrf_rerank,PP-069,IT_security,easy,[4],"[3, 4, 12, 2, 3]",0,1,1,0.5
+hybrid_rrf_rerank,PP-070,IT_security,medium,[5],"[5, 11, 11, 2, 4]",1,1,1,1.0
+hybrid_rrf_rerank,PP-071,IT_security,hard,[5],"[5, 5, 11, 11, 4]",1,1,1,1.0
+hybrid_rrf_rerank,PP-072,IT_security,easy,[6],"[6, 8, 9, 10, 10]",1,1,1,1.0
+hybrid_rrf_rerank,PP-073,IT_security,medium,[7],"[2, 2, 11, 2, 10]",0,0,0,0.0
+hybrid_rrf_rerank,PP-074,Amherst_travel,hard,[3],"[5, 6, 1, 10, 8]",0,0,0,0.0
+hybrid_rrf_rerank,PP-075,Amherst_travel,easy,[4],"[4, 10, 5, 38, 34]",1,1,1,1.0
+hybrid_rrf_rerank,PP-076,Amherst_travel,medium,[4],"[4, 5, 10, 1, 6]",1,1,1,1.0
+hybrid_rrf_rerank,PP-077,Amherst_travel,hard,[4],"[4, 55, 7, 8, 4]",1,1,1,1.0
+hybrid_rrf_rerank,PP-078,Amherst_travel,easy,[4],"[4, 5, 5, 54, 5]",1,1,1,1.0
+hybrid_rrf_rerank,PP-079,Amherst_travel,medium,[4],"[5, 6, 6, 4, 10]",0,0,1,0.25
+hybrid_rrf_rerank,PP-080,Amherst_travel,hard,[5],"[5, 5, 5, 34, 41]",1,1,1,1.0
+hybrid_rrf_rerank,PP-081,Amherst_travel,easy,[5],"[5, 5, 6, 1, 5]",1,1,1,1.0
+hybrid_rrf_rerank,PP-082,Amherst_travel,medium,[7],"[10, 1, 7, 7, 8]",0,1,1,0.3333333333333333
+hybrid_rrf_rerank,PP-083,Amherst_travel,hard,[7],"[7, 8, 7, 54, 35]",1,1,1,1.0
+hybrid_rrf_rerank,PP-084,Amherst_travel,easy,[7],"[7, 1, 5, 10, 6]",1,1,1,1.0
+hybrid_rrf_rerank,PP-085,Amherst_travel,medium,[8],"[8, 7, 35, 43, 43]",1,1,1,1.0
+hybrid_rrf_rerank,PP-086,Amherst_travel,hard,[8],"[5, 8, 35, 9, 54]",0,1,1,0.5
+hybrid_rrf_rerank,PP-087,Amherst_travel,easy,[8],"[8, 8, 9, 9, 4]",1,1,1,1.0
+hybrid_rrf_rerank,PP-088,Amherst_travel,medium,[8],"[8, 8, 3, 2, 54]",1,1,1,1.0
+hybrid_rrf_rerank,PP-089,Amherst_travel,hard,[9],"[4, 9, 4, 34, 3]",0,1,1,0.5
+hybrid_rrf_rerank,PP-090,Amherst_travel,easy,[9],"[9, 40, 45, 8, 35]",1,1,1,1.0
+hybrid_rrf_rerank,PP-091,Amherst_travel,medium,[9],"[9, 9, 7, 8, 8]",1,1,1,1.0
+hybrid_rrf_rerank,PP-092,Amherst_travel,hard,[9],"[9, 4, 54, 54, 4]",1,1,1,1.0

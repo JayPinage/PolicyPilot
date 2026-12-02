@@ -19,8 +19,8 @@ async def create_admin():
     full_name = input("Admin name: ").strip()
     password = getpass("Admin password: ")
 
-    if len(password) < 12:
-        print("Password must contain at least 12 characters")
+    if len(password) < 5:
+        print("Password must contain at least 5 characters")
         return
 
     async with AsyncSessionLocal() as db:

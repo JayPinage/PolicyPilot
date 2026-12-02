@@ -20,6 +20,7 @@ app.add_middleware(
         "http://127.0.0.1:5173",
         "http://localhost:3000",
         "http://127.0.0.1:3000",
+        "https://6fcgv2p5-5173.inc1.devtunnels.ms"
     ],
     allow_origin_regex=r"^https?://(localhost|127\.0\.0\.1)(:\d+)?$",
     allow_credentials=True,
@@ -37,3 +38,7 @@ app.include_router(chat_router)
 @app.get("/")
 async def root():
     return {"message": "PolicyPilot API is running"}
+
+@app.get("/health")
+async def root():
+    return {"message": "PolicyPilot is running"}
