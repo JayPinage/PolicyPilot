@@ -16,10 +16,12 @@ app = FastAPI(title="PolicyPilot")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-    
         "https://policy-pilot-yclm.vercel.app"
     ],
-    allow_origin_regex=r"^https?://(localhost|127\.0\.0\.1)(:\d+)?$",
+    allow_origin_regex=(
+        r"^https://policy-pilot-yclm-[a-z0-9-]+\.vercel\.app$"
+        r"|^https?://(localhost|127\.0\.0\.1)(:\d+)?$"
+    ),
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
